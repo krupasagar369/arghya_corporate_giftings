@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Next.js build files
+.next/
+out/
+build/
+
+# Environment variables and secrets
+.env*
+!.env.example
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs
+*.log
+
+# Deployment
+.vercel/
+
+# Backup files
+*.bak
+*.backup
+
+# Operating system files
+.DS_Store
+Thumbs.db
